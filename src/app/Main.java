@@ -24,6 +24,7 @@ public class Main {
             }
             case "list" -> {
                 System.out.println("List of tasks:");
+                service.listTask();
             }
             default -> {
                 System.out.println("Unknown command");

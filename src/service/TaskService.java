@@ -19,4 +19,15 @@ public class TaskService {
         taskList.add(new Task(id, description));
     }
 
+    public void listTask() {
+        if (taskList.isEmpty()) {
+            System.out.println("List is empty");
+            return;
+        }
+
+        for (Task task : taskList) {
+            System.out.println(task);
+        }
+    }
+
 }
