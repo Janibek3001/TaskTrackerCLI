@@ -50,4 +50,11 @@ public class Task {
     public String toString() {
         return "[" + id + "] " + description + "(" + status + ")\n";
     }
+
+    public String toJson() {
+        return String.format(
+                "{\"id\":%d, \"description\":\"%s\", \"status\":\"%s\", \"created\":\"%s\", \"updated\":\"%s\"}",
+                id, description, status, createdAt, updatedAt
+        );
+    }
 }

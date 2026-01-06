@@ -20,6 +20,7 @@ public class Main {
                     return;
                 }
                 service.addTask(args[1]);
+                service.saveTasks();
                 System.out.println("Task added successfully! (ID: 1)");
             }
             case "list" -> {
